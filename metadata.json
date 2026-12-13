@@ -1,0 +1,6 @@
+{
+  "name": "Fonema Studio",
+  "description": "Entrenador interactivo de pronunciación multilingüe con análisis acústico y consejos personalizados de IA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
